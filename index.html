@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>c-4 imran</title>
+  </head>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      max-width: 800px;
+      /* height: 500px; */
+      /* background-color: rgb(9, 54, 88); */
+      background: linear-gradient(to bottom, #191d22, #00a4b0);
+      padding: 50px;
+      width: 100%;
+    }
+    .parent {
+      max-width: 800px;
+      background-color: #20242d;
+      padding-inline: 20px;
+      padding-bottom: 30px;
+
+      /* height: 500px; */
+      border-radius: 15px;
+      /* box-shadow: 0px -5px 10px black; */
+      box-shadow: 0px -16px 20px rgba(0, 0, 0, 0.6);
+    }
+    .child {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 80px;
+      padding-block: 10px;
+    }
+    .list {
+      display: flex;
+      gap: 20px;
+    }
+    .child img {
+      width: 40px;
+      border-radius: 100px;
+    }
+    .child a {
+      color: white;
+      text-decoration: none;
+    }
+    .child a:hover {
+      color: aqua;
+    }
+    .scnd-parent {
+      color: white;
+    }
+    /* .about {
+      display: flex;
+      flex-direction: column;
+      gap: 0px;
+    } */
+    .about h1 {
+      margin: 0;
+    }
+    .about h3 {
+      margin: 0;
+    }
+    .fronted {
+      color: aqua;
+    }
+    .picture img {
+      /* width: 350px; */
+      display: block;
+      width: 100%;
+    }
+    .scnd {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .link a {
+      font-size: 18px;
+      border-radius: 100px;
+      color: aqua;
+      border: 2px solid aqua;
+      padding: 4px;
+    }
+    .link a:hover {
+      background-color: white;
+      color: black;
+    }
+    button {
+      margin-top: 20px;
+      border-style: none;
+      padding-inline: 18px;
+      padding-block: 8px;
+      font-size: 14px;
+      border-radius: 100px;
+      background-color: aqua;
+    }
+    button:hover {
+      background-color: white;
+    }
+
+    @media (max-width: 600px) {
+      .child {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .list a {
+        font-size: 12px;
+      }
+      .scnd {
+        flex-direction: column;
+      }
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="parent">
+        <div class="child">
+          <img src="./ih logo.png" alt="" />
+          <div class="list">
+            <a href="https://ra2by.github.io/c-1/" target="_blank">C-1</a>
+            <a href="https://ra2by.github.io/c-2/" target="_blank">C-2</a>
+            <a href="https://ra2by.github.io/c-3/" target="_blank">C-3</a>
+            <a href="https://ra2by.github.io/hot-gadgates/" target="_blank"
+              >HOT-GADGATES</a
+            >
+            <a href="#" target="_blank">CONTACT</a>
+          </div>
+        </div>
+        <div class="scnd">
+          <div class="scnd-parent">
+            <div class="about">
+              <h3>Hello, It's Me</h3>
+              <h1>Imran hossain</h1>
+              <h3>
+                And i Am a <span class="fronted"> Fronted Developer</span>
+              </h3>
+              <p>
+                My name is Imran, and I am a passionate web developer. I
+                specialize in creating modern, responsive, and user-friendly
+                websites. I build efficient digital solutions that help
+                businesses grow and succeed online.
+              </p>
+              <div class="link">
+                <a href="https://www.facebook.com/" target="_blank"
+                  ><i class="fa-brands fa-facebook"></i
+                ></a>
+                <a href=""><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.instagram.com/" target="_blank"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+                <a
+                  href="https://www.linkedin.com/in/imran-hasan-2483b338a/"
+                  target="_blank"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+              </div>
+              <button>Download cv</button>
+            </div>
+          </div>
+          <div class="picture">
+            <img src="./image 11 (1).png" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
